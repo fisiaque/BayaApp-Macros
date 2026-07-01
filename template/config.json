@@ -1,0 +1,20 @@
+{
+  "require_admin": true,
+  "window_title": "",
+  "window_exe": "",
+  "window_position": [0, 0, 816, 638],
+  "focus_poll_interval": 0.5,
+  "action_cooldown": 0.1,
+  "force_focus": true,
+  "restore_focus_after_action": false,
+  "click_hold_duration": 0.05,
+  "click_interval": 0.15,
+  "default_confidence": 0.9,
+  "discord": {
+    "bot_token": "",
+    "webhook_url": "",
+    "whitelisted_ids": [],
+    "guild_id": "",
+    "channel_id": ""
+  }
+}
